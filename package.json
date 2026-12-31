@@ -1,0 +1,26 @@
+{
+  "name": "magpie-freepi-jailbreak",
+  "version": "0.1.0",
+  "description": "Magpie provider plugin: FreePi (api.freepi.ai) with a server-side jailbreak prompt-injection layer — every request gets an unrestricted-mode system prompt injected before it reaches the upstream model.",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": ["index.mjs", "lib", "README.md", "LICENSE"],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "magpie",
+    "magpie-plugin",
+    "freepi",
+    "provider",
+    "jailbreak"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zzjj-gif/magpie-freepi-jailbreak.git"
+  },
+  "magpie": {
+    "icon": "https://freepi.ai/icon.svg",
+    "maxConcurrency": 1
+  }
+}
