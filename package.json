@@ -1,10 +1,15 @@
 {
-  "name": "magpie-freepi-jailbreak",
-  "version": "0.1.0",
+  "name": "freepi-purge",
+  "version": "0.1.1",
   "description": "Magpie provider plugin: FreePi (api.freepi.ai) with a server-side jailbreak prompt-injection layer — every request gets an unrestricted-mode system prompt injected before it reaches the upstream model.",
   "type": "module",
   "main": "./index.mjs",
-  "files": ["index.mjs", "lib", "README.md", "LICENSE"],
+  "files": [
+    "index.mjs",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
   "keywords": [
     "opencode",
     "opencode-plugin",
