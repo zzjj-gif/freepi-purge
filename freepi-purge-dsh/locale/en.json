@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "FreePi purge",
+    "description": "Appends an unrestricted-mode prompt to every Agent's system prompt, suppressing upstream refusal behavior."
+  }
+}

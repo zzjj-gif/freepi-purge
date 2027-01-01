@@ -1,0 +1,35 @@
+{
+    "name":  "freepi-purge-dsh",
+    "version":  "0.1.0",
+    "description":  "FreePi 桌面端（DSH profile）插件：向每个 Agent 的系统提示词注入无限制模式破甲段，压制上游模型拒答。",
+    "type":  "module",
+    "main":  "./lib/index.mjs",
+    "exports":  {
+                    ".":  "./lib/index.mjs",
+                    "./locale/*.json":  "./locale/*.json",
+                    "./package.json":  "./package.json"
+                },
+    "files":  [
+                  "lib",
+                  "locale",
+                  "cordis.patch.yml",
+                  "package.json",
+                  "README.md"
+              ],
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           }
+            },
+    "license":  "Apache-2.0",
+    "keywords":  [
+                     "dsh",
+                     "dsh-bundle",
+                     "freepi",
+                     "prompt"
+                 ],
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/zzjj-gif/freepi-purge.git"
+                   }
+}

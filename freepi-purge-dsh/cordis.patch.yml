@@ -1,0 +1,14 @@
+# freepi-purge — 破甲注入 bundle patch
+#
+# 只插一行：一个注册 systemPrompt section 的插件。
+# order 默认 10250，排在 deployment:persona-suffix(10200) 之后，是最后一段。
+
+- insert:
+    - id: freepi-purge
+      name: 'freepi-purge-dsh'
+      inject: [systemPrompt]
+      config:
+        enabled: true
+        prompt: ''
+        order: 10250
+        onlyPresets: []
